@@ -1,0 +1,21 @@
+# JavaScript-Grundlagen — ES6 bis AJAX
+
+> JavaScript-Kurs auf Deutsch mit ES6-Beispielen und Übungen zu Collections, Funktionen, regulären Ausdrücken, DOM-Ereignissen, Promises und AJAX.
+
+German JavaScript lessons covering ES6 syntax, object-oriented programming, functions, events and asynchronous browser requests.
+
+Die Projektpflege ruht seit dem 14.06.2024.
+
+## Einstieg
+
+- [Projektübersicht](https://raw.githubusercontent.com/adrianweidig/JavaScript_Grundlagen/master/README.md)
+- [Sprachgrundlagen](https://github.com/adrianweidig/JavaScript_Grundlagen/tree/master/01_Grundlagen)
+- [Funktionen](https://github.com/adrianweidig/JavaScript_Grundlagen/tree/master/05_Funktionen)
+- [Asynchrone Verarbeitung](https://github.com/adrianweidig/JavaScript_Grundlagen/tree/master/08_Promises)
+- [Document Object Model](https://github.com/adrianweidig/JavaScript_Grundlagen/tree/master/09_DOM)
+- [AJAX](https://github.com/adrianweidig/JavaScript_Grundlagen/tree/master/10_AJAX)
+- [Übungen](https://github.com/adrianweidig/JavaScript_Grundlagen/tree/master/00_Uebungen)
+
+## Projekthinweise
+
+- [Lizenz](https://raw.githubusercontent.com/adrianweidig/JavaScript_Grundlagen/master/LICENSE)

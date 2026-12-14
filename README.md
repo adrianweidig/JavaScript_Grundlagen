@@ -1,13 +1,14 @@
-# JavaScript Grundlagen
+# JavaScript-Grundlagen — ES6 bis AJAX
 
-> ab 14.06.2024 keine Änderungen mehr - aktueller Freeze-Zustand und keine weitere Bearbeitung
+> **Pflegestatus** · Die Projektpflege ruht seit dem 14.06.2024.
 
+JavaScript-Kurs auf Deutsch mit ES6-Beispielen und Übungen zu Collections, Funktionen, regulären Ausdrücken, DOM-Ereignissen, Promises und AJAX.
 
-**Dieses Repository wird ab dem 14.06.2024 nicht mehr aktiv gepflegt und dient nur noch zur eigenen Retrospektive.**
+**English** · German JavaScript lessons covering ES6 syntax, object-oriented programming, functions, events and asynchronous browser requests.
 
-## Beschreibung
+[Sprachgrundlagen](01_Grundlagen) · [Funktionen](05_Funktionen) · [Asynchrone Verarbeitung](08_Promises) · [llms.txt](llms.txt)
 
-Dieses Repository enthält Übungen und Beispiele zu den Grundlagen der JavaScript-Programmierung. Es dient dazu, eigene Lösungen abzugleichen, zukünftige Wiederholungen durchzuführen und persönliche Retrospektiven zu ermöglichen.
+Diese Sammlung dient der persönlichen Wiederholung und dem Vergleich eigener Lösungen.
 
 **Hinweis:** Die benötigten `node_modules` wurden nicht auf GitHub gepusht. Bei Bedarf müssen sie mit npm nachinstalliert werden.
 
